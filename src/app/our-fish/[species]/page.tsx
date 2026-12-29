@@ -18,6 +18,7 @@ import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Container } from "@/components/ui/Container";
 import { CtaBand } from "@/components/ui/CtaBand";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
+import { PillSwitch } from "@/components/ui/PillSwitch";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { getSpecies, species } from "@/data/fish";
@@ -100,28 +101,14 @@ export default async function SpeciesPage({
             </div>
 
             <div>
-              <nav aria-label="Species">
-                <ul className="flex flex-wrap gap-2">
-                  {species.map((item) => {
-                    const current = item.slug === fish.slug;
-                    return (
-                      <li key={item.slug}>
-                        <Link
-                          href={`/our-fish/${item.slug}`}
-                          aria-current={current ? "page" : undefined}
-                          className={`inline-flex rounded-pill border-2 px-5 py-2 text-sm font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sea-deep ${
-                            current
-                              ? "border-abyss bg-abyss text-white"
-                              : "border-line bg-white text-abyss hover:border-abyss"
-                          }`}
-                        >
-                          {item.name}
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-              </nav>
+              <PillSwitch
+                label="Species"
+                items={species.map((item) => ({
+                  label: item.name,
+                  href: `/our-fish/${item.slug}`,
+                }))}
+                currentHref={`/our-fish/${fish.slug}`}
+              />
 
               <h1
                 id="page-title"
