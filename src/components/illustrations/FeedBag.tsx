@@ -1,4 +1,4 @@
-export type FeedStage = "starter" | "grower" | "finisher";
+import type { FeedStage } from "@/data/feed";
 
 interface FeedBagProps {
   stage: FeedStage;
