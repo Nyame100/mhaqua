@@ -60,5 +60,8 @@
   h4 {
     font-family: var(--font-display);
     letter-spacing: -0.02em;
+    /* Set by tinted sections (see Section.tsx). When unset this resolves to
+       the inherited colour, and any text-* utility on a heading wins. */
+    color: var(--heading-color);
   }
 }

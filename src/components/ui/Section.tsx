@@ -14,8 +14,8 @@ const toneClasses: Record<SectionTone, string> = {
   white: "bg-white text-abyss",
   foam: "bg-foam text-abyss",
   leaf: "bg-leaf text-abyss",
-  green: "bg-green text-leaf [&_h2]:text-white [&_h3]:text-white",
-  abyss: "bg-abyss text-mist [&_h2]:text-white [&_h3]:text-white",
+  green: "bg-green text-leaf [--heading-color:var(--color-white)]",
+  abyss: "bg-abyss text-mist [--heading-color:var(--color-white)]",
 };
 
 export function Section({
