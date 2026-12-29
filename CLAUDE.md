@@ -11,6 +11,7 @@ Company website for MHAqua: catfish and tilapia farming, plus MHAqua Feed (own-b
 - Ask before adding any npm dependency, and say why it's needed.
 - Do not change config files (.claude/, .gitignore, tsconfig.json, eslint.config.mjs, next.config.ts, package.json) unless the prompt asks.
 - Never read or create .env files.
+- Never leave background processes running. If you start a server for testing, bind it to 127.0.0.1, stop it before you finish, and confirm the port is free.
 
 ## Stack
 
