@@ -5,6 +5,7 @@
 Company website for MHAqua: catfish and tilapia farming, plus MHAqua Feed (own-brand fish feed). Structure inspired by mowi.com.
 
 ## Workflow (non-negotiable)
+
 - NEVER run git commands of any kind. Richy reviews and commits everything himself.
 - Do only what the prompt asks. If something else looks wrong, mention it — don't fix it.
 - Ask before adding any npm dependency, and say why it's needed.
@@ -12,12 +13,14 @@ Company website for MHAqua: catfish and tilapia farming, plus MHAqua Feed (own-b
 - Never read or create .env files.
 
 ## Stack
+
 - Next.js 16, App Router, code in `src/`
 - TypeScript strict mode
 - Tailwind CSS v4: there is NO tailwind.config.ts. Brand tokens live in `src/app/globals.css` inside `@theme`.
 - ESLint + Prettier
 
 ## Conventions
+
 - Use `interface` (not `type`) for object shapes.
 - Server Components by default. Add "use client" only when a component needs state, effects or browser APIs, and say why.
 - Use brand tokens from `@theme` — never hard-coded hex colours.
@@ -25,5 +28,6 @@ Company website for MHAqua: catfish and tilapia farming, plus MHAqua Feed (own-b
 - Accessible markup: real <button>, <a>, labels for inputs, alt text on images.
 
 ## When you finish a task
+
 1. Run `npm run lint` and fix any issues you introduced.
 2. List every file you created or changed, with one line on what changed.
