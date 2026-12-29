@@ -1,32 +1,26 @@
 import type { Metadata } from "next";
-import type { ComponentType, SVGProps } from "react";
 import { SpeciesIllustration } from "@/components/fish/SpeciesIllustration";
 import {
   CalendarIcon,
   ChatIcon,
   MailIcon,
-  PlusIcon,
   TruckIcon,
 } from "@/components/icons";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Container } from "@/components/ui/Container";
 import { CtaBand } from "@/components/ui/CtaBand";
+import { Faq, type FaqItem } from "@/components/ui/Faq";
 import { PageHero } from "@/components/ui/PageHero";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { StepCards, type StepItem } from "@/components/ui/StepCards";
 import { species, type FishSpecies } from "@/data/fish";
 
 export const metadata: Metadata = {
   title: "Our fish | MHAqua",
 };
 
-interface OrderStep {
-  icon: ComponentType<SVGProps<SVGSVGElement>>;
-  title: string;
-  text: string;
-}
-
-const orderSteps: OrderStep[] = [
+const orderSteps: StepItem[] = [
   {
     icon: ChatIcon,
     title: "Send an enquiry",
@@ -49,12 +43,7 @@ const orderSteps: OrderStep[] = [
   },
 ];
 
-interface Faq {
-  question: string;
-  answer: string;
-}
-
-const faqs: Faq[] = [
+const faqs: FaqItem[] = [
   {
     question: "Do you deliver? Where?",
     answer:
@@ -202,26 +191,7 @@ export default function OurFishPage() {
             eyebrow="Ordering"
             title="How ordering works."
           />
-          <ol className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {orderSteps.map(({ icon: Icon, title, text }, index) => (
-              <li
-                key={title}
-                className="relative rounded-card border border-line bg-white p-7"
-              >
-                <span
-                  aria-hidden="true"
-                  className="absolute top-6 right-7 font-display text-5xl leading-none font-extrabold text-mist"
-                >
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="flex size-12 items-center justify-center rounded-2xl bg-foam text-sea-deep">
-                  <Icon />
-                </span>
-                <h3 className="mt-6 text-xl font-bold">{title}</h3>
-                <p className="mt-2 text-sm text-muted">{text}</p>
-              </li>
-            ))}
-          </ol>
+          <StepCards items={orderSteps} className="mt-12" />
         </Container>
       </Section>
 
@@ -232,22 +202,7 @@ export default function OurFishPage() {
             eyebrow="FAQ"
             title="Good to know."
           />
-          <div className="space-y-3">
-            {faqs.map((faq) => (
-              <details
-                key={faq.question}
-                className="group rounded-card border border-line bg-white"
-              >
-                <summary className="flex cursor-pointer list-none items-center justify-between gap-4 rounded-card px-6 py-5 text-lg font-bold focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sea-deep [&::-webkit-details-marker]:hidden">
-                  {faq.question}
-                  <span className="flex size-9 shrink-0 items-center justify-center rounded-pill bg-foam text-sea-deep transition-transform group-open:rotate-45">
-                    <PlusIcon width={18} height={18} />
-                  </span>
-                </summary>
-                <p className="px-6 pb-6 text-muted">{faq.answer}</p>
-              </details>
-            ))}
-          </div>
+          <Faq items={faqs} />
         </Container>
       </Section>
 
