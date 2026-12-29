@@ -216,3 +216,28 @@ export function StoreIcon(props: IconProps) {
     </BaseIcon>
   );
 }
+
+export function CalendarIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <rect x="3" y="4" width="18" height="18" rx="2" />
+      <path d="M16 2v4M8 2v4M3 10h18" />
+    </BaseIcon>
+  );
+}
+
+export function ThermometerIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0z" />
+    </BaseIcon>
+  );
+}
+
+export function PlusIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M12 5v14M5 12h14" />
+    </BaseIcon>
+  );
+}

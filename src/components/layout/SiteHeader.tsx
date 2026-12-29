@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { ChatIcon, ClockIcon, PhoneIcon, PinIcon } from "@/components/icons";
-import { siteConfig, telHref } from "@/lib/site";
+import { siteConfig, telHref, waHref } from "@/lib/site";
 import { MobileMenu } from "./MobileMenu";
 import { NavLinks } from "./NavLinks";
 
@@ -36,10 +36,7 @@ export function SiteHeader() {
                 <PhoneIcon width={14} height={14} />
                 {siteConfig.phone}
               </a>
-              <a
-                href={`https://wa.me/${siteConfig.whatsapp.replace(/\D/g, "")}`}
-                className={topBarLink}
-              >
+              <a href={waHref(siteConfig.whatsapp)} className={topBarLink}>
                 <ChatIcon width={14} height={14} />
                 WhatsApp orders
               </a>
