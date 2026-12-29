@@ -4,9 +4,8 @@ type PhotoTone = "sea" | "green" | "dark";
 
 interface PhotoPlaceholderProps {
   caption: string;
-  /** Any CSS height, e.g. "320px" or "24rem". */
-  height: string;
   tone?: PhotoTone;
+  /** Set the height here, e.g. "h-80 lg:h-[560px]". */
   className?: string;
 }
 
@@ -18,7 +17,6 @@ const toneClasses: Record<PhotoTone, string> = {
 
 export function PhotoPlaceholder({
   caption,
-  height,
   tone = "sea",
   className = "",
 }: PhotoPlaceholderProps) {
@@ -26,7 +24,6 @@ export function PhotoPlaceholder({
     <div
       role="img"
       aria-label={`Photo placeholder: ${caption}`}
-      style={{ height }}
       className={`relative overflow-hidden rounded-panel ${toneClasses[tone]} ${className}`}
     >
       <Rings className="absolute -top-24 -right-24 w-72" />
