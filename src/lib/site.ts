@@ -17,3 +17,10 @@ export const siteConfig: SiteConfig = {
   hours: "Mon–Sat, [hours]",
   location: "[Location]",
 };
+
+/** Builds a tel: href, keeping only digits and a leading "+". */
+export function telHref(phone: string): string {
+  const trimmed = phone.trim();
+  const prefix = trimmed.startsWith("+") ? "+" : "";
+  return `tel:${prefix}${trimmed.replace(/\D/g, "")}`;
+}

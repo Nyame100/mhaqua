@@ -178,3 +178,41 @@ export function CheckIcon(props: IconProps) {
     </BaseIcon>
   );
 }
+
+export function LeafIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10z" />
+      <path d="M2 21c0-3 1.9-5.4 5.2-6.1 2.4-.5 4.9-2 5.8-3.9" />
+    </BaseIcon>
+  );
+}
+
+export function UsersIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <circle cx="9" cy="7" r="4" />
+      <path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2" />
+      <path d="M16 3.1a4 4 0 0 1 0 7.8M21 21v-2a4 4 0 0 0-3-3.9" />
+    </BaseIcon>
+  );
+}
+
+export function FishIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M3 12c2.5-4 6.5-6 11-5 2.4.5 4.4 2 5.5 5-1.1 3-3.1 4.5-5.5 5-4.5 1-8.5-1-11-5z" />
+      <path d="M19.5 12L22 9v6z" />
+      <path d="M8 11h.01" />
+    </BaseIcon>
+  );
+}
+
+export function StoreIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M3 9l2-5h14l2 5M3 9h18M4 9v11h16V9" />
+      <path d="M9 20v-5h6v5" />
+    </BaseIcon>
+  );
+}

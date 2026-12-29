@@ -2,7 +2,7 @@ import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { ClockIcon, MailIcon, PhoneIcon, PinIcon } from "@/components/icons";
 import { footerNav } from "@/lib/navigation";
-import { siteConfig } from "@/lib/site";
+import { siteConfig, telHref } from "@/lib/site";
 
 const footerLink =
   "hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-mint";
@@ -49,7 +49,7 @@ export function SiteFooter() {
               </p>
               <p>
                 <a
-                  href={`tel:${siteConfig.phone.replace(/[^\d+]/g, "")}`}
+                  href={telHref(siteConfig.phone)}
                   className={`flex items-start gap-2 ${footerLink}`}
                 >
                   <PhoneIcon
