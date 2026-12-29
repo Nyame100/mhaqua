@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Logo } from "@/components/brand/Logo";
 import { ChatIcon, ClockIcon, PhoneIcon, PinIcon } from "@/components/icons";
-import { siteConfig } from "@/lib/site";
+import { siteConfig, telHref } from "@/lib/site";
 import { MobileMenu } from "./MobileMenu";
 import { NavLinks } from "./NavLinks";
 
@@ -32,10 +32,7 @@ export function SiteHeader() {
               </span>
             </div>
             <div className="flex items-center gap-5">
-              <a
-                href={`tel:${siteConfig.phone.replace(/[^\d+]/g, "")}`}
-                className={topBarLink}
-              >
+              <a href={telHref(siteConfig.phone)} className={topBarLink}>
                 <PhoneIcon width={14} height={14} />
                 {siteConfig.phone}
               </a>
