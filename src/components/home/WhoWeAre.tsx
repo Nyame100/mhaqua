@@ -1,35 +1,11 @@
 import Link from "next/link";
-import type { ComponentType, SVGProps } from "react";
-import {
-  ArrowRightIcon,
-  DropIcon,
-  HandshakeIcon,
-  ShieldIcon,
-} from "@/components/icons";
+import { companyValues } from "@/components/brand/values";
+import { ArrowRightIcon } from "@/components/icons";
 import { Container } from "@/components/ui/Container";
 import { Eyebrow } from "@/components/ui/Eyebrow";
 import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
 import { Section } from "@/components/ui/Section";
-
-interface Value {
-  icon: ComponentType<SVGProps<SVGSVGElement>>;
-  title: string;
-  text: string;
-}
-
-const values: Value[] = [
-  { icon: ShieldIcon, title: "Quality", text: "Consistent size and taste" },
-  {
-    icon: DropIcon,
-    title: "Responsibility",
-    text: "Clean water, healthy fish",
-  },
-  {
-    icon: HandshakeIcon,
-    title: "Partnership",
-    text: "Growing with local farmers",
-  },
-];
+import { ValueList } from "@/components/ui/ValueList";
 
 export function WhoWeAre() {
   return (
@@ -64,19 +40,7 @@ export function WhoWeAre() {
             means steady quality for buyers, and proven feed for farmers.
           </p>
 
-          <ul className="mt-10 grid gap-6 sm:grid-cols-3">
-            {values.map(({ icon: Icon, title, text }) => (
-              <li key={title} className="flex gap-4 sm:block">
-                <span className="flex size-12 shrink-0 items-center justify-center rounded-2xl bg-foam text-sea-deep">
-                  <Icon />
-                </span>
-                <div>
-                  <h3 className="text-lg font-bold sm:mt-4">{title}</h3>
-                  <p className="mt-1 text-sm text-muted">{text}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <ValueList items={companyValues} className="mt-10" />
 
           <Link
             href="/about"
