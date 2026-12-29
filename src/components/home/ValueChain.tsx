@@ -1,4 +1,3 @@
-import type { ComponentType, SVGProps } from "react";
 import {
   EggIcon,
   ScaleIcon,
@@ -9,15 +8,9 @@ import {
 import { Container } from "@/components/ui/Container";
 import { Section } from "@/components/ui/Section";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { StepCards, type StepItem } from "@/components/ui/StepCards";
 
-interface Step {
-  icon: ComponentType<SVGProps<SVGSVGElement>>;
-  title: string;
-  text: string;
-  feed?: boolean;
-}
-
-const steps: Step[] = [
+const steps: StepItem[] = [
   {
     icon: EggIcon,
     title: "Hatchery",
@@ -27,7 +20,7 @@ const steps: Step[] = [
     icon: WheatIcon,
     title: "Feed",
     text: "MHAqua Feed, made for each stage of growth.",
-    feed: true,
+    accent: true,
   },
   {
     icon: WavesIcon,
@@ -62,30 +55,12 @@ export function ValueChain() {
           }
         />
 
-        <ol className="mt-14 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
-          {steps.map(({ icon: Icon, title, text, feed }, index) => (
-            <li
-              key={title}
-              className="relative rounded-card border border-line bg-white p-6"
-            >
-              <span
-                aria-hidden="true"
-                className="absolute top-5 right-6 font-display text-5xl leading-none font-extrabold text-mist"
-              >
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <span
-                className={`flex size-18 items-center justify-center rounded-pill text-white ${
-                  feed ? "bg-green" : "bg-sea-deep"
-                }`}
-              >
-                <Icon width={32} height={32} />
-              </span>
-              <h3 className="mt-6 text-xl font-bold">{title}</h3>
-              <p className="mt-2 text-sm text-muted">{text}</p>
-            </li>
-          ))}
-        </ol>
+        <StepCards
+          items={steps}
+          variant="circle"
+          columns={5}
+          className="mt-14"
+        />
       </Container>
     </Section>
   );

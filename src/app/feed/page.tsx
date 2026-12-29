@@ -230,7 +230,7 @@ export default function FeedPage() {
               <h3 className="mt-6 text-2xl font-bold">From a stockist</h3>
               <p className="mt-3">[stockist list]</p>
               <Link
-                href="/partner"
+                href="/partner#stockists"
                 className="mt-8 inline-flex items-center gap-2 self-start rounded-sm font-semibold text-mint hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-mint"
               >
                 Become a stockist
