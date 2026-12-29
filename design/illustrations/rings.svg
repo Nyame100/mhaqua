@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" aria-hidden="true">
+<!-- Decorative ripple rings; colour comes from currentColor -->
+  <circle cx="300" cy="300" r="40" fill="none" stroke="currentColor" stroke-opacity="0.350" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="80" fill="none" stroke="currentColor" stroke-opacity="0.306" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="120" fill="none" stroke="currentColor" stroke-opacity="0.262" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="160" fill="none" stroke="currentColor" stroke-opacity="0.219" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="200" fill="none" stroke="currentColor" stroke-opacity="0.175" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="240" fill="none" stroke="currentColor" stroke-opacity="0.131" stroke-width="1.5"/>
+  <circle cx="300" cy="300" r="280" fill="none" stroke="currentColor" stroke-opacity="0.087" stroke-width="1.5"/>
+</svg>

@@ -92,3 +92,11 @@ export function ArrowRightIcon(props: IconProps) {
     </BaseIcon>
   );
 }
+
+export function DropIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M12 2.7s-6 6.6-6 11.3a6 6 0 0 0 12 0c0-4.7-6-11.3-6-11.3z" />
+    </BaseIcon>
+  );
+}

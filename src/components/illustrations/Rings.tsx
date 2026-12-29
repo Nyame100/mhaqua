@@ -1,0 +1,79 @@
+interface RingsProps {
+  className?: string;
+}
+
+export function Rings({ className = "" }: RingsProps) {
+  return (
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      viewBox="0 0 600 600"
+      aria-hidden="true"
+      focusable="false"
+      className={`h-auto ${className}`}
+    >
+      <circle
+        cx="300"
+        cy="300"
+        r="40"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.350"
+        strokeWidth="1.5"
+      />
+      <circle
+        cx="300"
+        cy="300"
+        r="80"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.306"
+        strokeWidth="1.5"
+      />
+      <circle
+        cx="300"
+        cy="300"
+        r="120"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.262"
+        strokeWidth="1.5"
+      />
+      <circle
+        cx="300"
+        cy="300"
+        r="160"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.219"
+        strokeWidth="1.5"
+      />
+      <circle
+        cx="300"
+        cy="300"
+        r="200"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.175"
+        strokeWidth="1.5"
+      />
+      <circle
+        cx="300"
+        cy="300"
+        r="240"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.131"
+        strokeWidth="1.5"
+      />
+      <circle
+        cx="300"
+        cy="300"
+        r="280"
+        fill="none"
+        stroke="currentColor"
+        strokeOpacity="0.087"
+        strokeWidth="1.5"
+      />
+    </svg>
+  );
+}
