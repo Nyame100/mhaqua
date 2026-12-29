@@ -34,6 +34,8 @@
   --radius-card: 24px;
   --radius-panel: 32px;
   --radius-pill: 9999px;
+
+  --container-site: 1200px;
 }
 
 @theme inline {
