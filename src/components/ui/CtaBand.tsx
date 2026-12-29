@@ -14,6 +14,8 @@ interface CtaBandProps {
   secondary?: CtaLink;
   /** id for the h2; change it if a page renders more than one band. */
   id?: string;
+  /** Extra classes for the section, e.g. top padding after a coloured section. */
+  className?: string;
 }
 
 export function CtaBand({
@@ -22,9 +24,10 @@ export function CtaBand({
   primary,
   secondary,
   id = "cta-heading",
+  className = "",
 }: CtaBandProps) {
   return (
-    <section aria-labelledby={id} className="pb-18 lg:pb-28">
+    <section aria-labelledby={id} className={`pb-18 lg:pb-28 ${className}`}>
       <Container>
         <div className="relative overflow-hidden rounded-[36px] bg-sea p-7 text-white lg:p-18">
           <Rings className="pointer-events-none absolute -bottom-56 -left-56 w-[36rem] text-white" />

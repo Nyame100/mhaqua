@@ -24,3 +24,8 @@ export function telHref(phone: string): string {
   const prefix = trimmed.startsWith("+") ? "+" : "";
   return `tel:${prefix}${trimmed.replace(/\D/g, "")}`;
 }
+
+/** Builds a wa.me link; wa.me needs the international number, digits only. */
+export function waHref(number: string): string {
+  return `https://wa.me/${number.replace(/\D/g, "")}`;
+}
