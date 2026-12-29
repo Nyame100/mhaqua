@@ -100,3 +100,81 @@ export function DropIcon(props: IconProps) {
     </BaseIcon>
   );
 }
+
+export function ShieldIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+    </BaseIcon>
+  );
+}
+
+export function HandshakeIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M11 17l2 2a1 1 0 1 0 3-3" />
+      <path d="M14 14l2.5 2.5a1 1 0 1 0 3-3l-3.9-3.9a3 3 0 0 0-4.2 0l-.9.9a1 1 0 1 1-3-3l2.8-2.8a5.8 5.8 0 0 1 7.1-.9l.5.3a2 2 0 0 0 1.4.3L21 4" />
+      <path d="M21 3l1 11h-2" />
+      <path d="M3 3L2 14l6.5 6.5a1 1 0 1 0 3-3" />
+      <path d="M3 4h8" />
+    </BaseIcon>
+  );
+}
+
+export function EggIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M12 2C8 2 5 8.5 5 14a7 7 0 0 0 14 0c0-5.5-3-12-7-12z" />
+    </BaseIcon>
+  );
+}
+
+export function WheatIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M12 22V8" />
+      <path d="M12 8c-2-1-3-3-3-5 2 0 3 2 3 5zm0 0c2-1 3-3 3-5-2 0-3 2-3 5z" />
+      <path d="M12 13c-2.5-.5-4-2.5-4-5 2.5.5 4 2.5 4 5zm0 0c2.5-.5 4-2.5 4-5-2.5.5-4 2.5-4 5z" />
+      <path d="M12 18c-2.5-.5-4-2.5-4-5 2.5.5 4 2.5 4 5zm0 0c2.5-.5 4-2.5 4-5-2.5.5-4 2.5-4 5z" />
+    </BaseIcon>
+  );
+}
+
+export function WavesIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M2 6c1.5 1.5 3.5 1.5 5 0s3.5-1.5 5 0 3.5 1.5 5 0 3.5-1.5 5 0" />
+      <path d="M2 12c1.5 1.5 3.5 1.5 5 0s3.5-1.5 5 0 3.5 1.5 5 0 3.5-1.5 5 0" />
+      <path d="M2 18c1.5 1.5 3.5 1.5 5 0s3.5-1.5 5 0 3.5 1.5 5 0 3.5-1.5 5 0" />
+    </BaseIcon>
+  );
+}
+
+export function ScaleIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M12 3v18M7 21h10M5 7h14" />
+      <path d="M2 14l3-7 3 7a3 3 0 0 1-6 0z" />
+      <path d="M16 14l3-7 3 7a3 3 0 0 1-6 0z" />
+    </BaseIcon>
+  );
+}
+
+export function TruckIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M3 6h11v10H3z" />
+      <path d="M14 9h4l3 3v4h-7" />
+      <circle cx="7" cy="18" r="2" />
+      <circle cx="17" cy="18" r="2" />
+    </BaseIcon>
+  );
+}
+
+export function CheckIcon(props: IconProps) {
+  return (
+    <BaseIcon {...props}>
+      <path d="M20 6L9 17l-5-5" />
+    </BaseIcon>
+  );
+}

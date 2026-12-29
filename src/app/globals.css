@@ -50,6 +50,10 @@
     background-color: var(--color-white);
   }
 
+  main {
+    flex: 1 0 auto;
+  }
+
   h1,
   h2,
   h3,
